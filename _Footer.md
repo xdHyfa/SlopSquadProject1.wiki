@@ -1,2 +1,2 @@
-Donkey KONG
-MARTIN LUTHER KONG
+# Donkey Kong (1981)
+
