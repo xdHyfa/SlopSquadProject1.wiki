@@ -1,4 +1,4 @@
-![image2](https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_DonkeyKong_image1600w.jpg)  
+![image2](https://i0.wp.com/1.bp.blogspot.com/-1SRuzfSRRpA/XnIXV7wBF6I/AAAAAAAAGXk/rS2kNpOr9SQyyIG49-AqI2qMD6_RQdq-ACLcBGAsYHQ/s1600/Donkey%2BKong.png?resize=800%2C209&ssl=1)  
   
 
 ![image](https://github.com/xdHyfa/SlopSquadProject1/blob/main/donkey%20kong.jpg)  
