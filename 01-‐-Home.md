@@ -10,7 +10,9 @@ https://www.youtube.com/watch?v=rYNMatF5hcU
 *Daniel Martínez  
 *Marcel Ribot  
 
-
-
-
-
+## Index of Sections  
+[General Analysis]  
+[Design]  
+[UI]  
+[Audio]
+[Art]  
