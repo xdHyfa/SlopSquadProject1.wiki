@@ -2,6 +2,7 @@
   
 
 ![image](https://github.com/xdHyfa/SlopSquadProject1/blob/main/donkey%20kong.jpg)  
-> Image Sources: https://www.youtube.com/watch?v=rYNMatF5hcU
-https://www.nintendo.com/es-es/Juegos/Arcade/Donkey-Kong-Original-Edition-918598.html?srsltid=AfmBOoqjs_FGH8jzWRkBpHcYznD7c4YbJcph7G3SHID18w_OYTHDfJeH  
+> Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   
+https://www.youtube.com/watch?v=rYNMatF5hcU
+
 
