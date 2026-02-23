@@ -1,2 +1,2 @@
-# Genre
-# Donkey Kong History 
+## Genre
+## Donkey Kong History 
