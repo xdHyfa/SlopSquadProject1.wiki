@@ -1,3 +1,4 @@
 ## Artistic mood
-## Sprites   https://www.spriters-resource.com/arcade/dk/
+## Sprites
+  https://www.spriters-resource.com/arcade/dk/
 ## Level art
