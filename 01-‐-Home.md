@@ -11,8 +11,8 @@ https://www.youtube.com/watch?v=rYNMatF5hcU
 *Marcel Ribot  
 
 ## Index of Sections  
-[General Analysis]  
-[Design]  
-[UI]  
-[Audio]
-[Art]  
+[General Analysis](https://github.com/xdHyfa/SlopSquadProject1/wiki/02-%E2%80%90-General-Analysis)  
+[Design](https://github.com/xdHyfa/SlopSquadProject1/wiki/03-%E2%80%90-Design)  
+[UI](https://github.com/xdHyfa/SlopSquadProject1/wiki/04-%E2%80%90-UI)  
+[Audio](https://github.com/xdHyfa/SlopSquadProject1/wiki/05-%E2%80%90-Audio)
+[Art](https://github.com/xdHyfa/SlopSquadProject1/wiki/06-%E2%80%90-Art)  
