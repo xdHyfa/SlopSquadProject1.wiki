@@ -5,10 +5,10 @@
 > Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   
 https://www.youtube.com/watch?v=rYNMatF5hcU
 ## Students Involved  
-*Nil Fernández  
-*Lux Duart  
-*Daniel Martínez  
-*Marcel Ribot  
+* Nil Fernández (Github Account), Responsibilities  
+* Lux Duart (Github account), Responsibilities  
+* Daniel Martínez (Github Account), Responsibilities  
+* Marcel Ribot (Github Account), Responsibilities  
 
 ## Index of Sections  
 [***01 - General Analysis***](https://github.com/xdHyfa/SlopSquadProject1/wiki/02-%E2%80%90-General-Analysis)  
