@@ -4,7 +4,7 @@
 ![image](https://github.com/xdHyfa/SlopSquadProject1/blob/main/donkey%20kong.jpg)  
 > Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   
 https://www.youtube.com/watch?v=rYNMatF5hcU
-## Students Involved:  
+## Students Involved  
 *Nil Fernández  
 *Lux Duart  
 *Daniel Martínez  
