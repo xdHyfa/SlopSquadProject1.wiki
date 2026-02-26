@@ -2,7 +2,7 @@
 Stage introduction 1:  
 Right before the begining of the first level, while Donkey Kong pulls the princess up truss.  
 
-[Escuchar audio](https://raw.githubusercontent.com/SlopSquadProject1/blob/main/wikiresources/Audio/Stage-Introduction-1.wav)
+[Escuchar audio](https://github.com/xdHyfa/SlopSquadProject1/blob/main/wikiresources/Audio/Stage-Introduction-1.wav)
   
 Stage introduction 2:  
 Right before the begining of the first level, after Donkey Kong is standing up top with the princess retained.  
