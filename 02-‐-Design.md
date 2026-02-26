@@ -4,12 +4,14 @@ The game is set on a construction site in New York City. Of course the villain i
 
 ## Level analysis
 
-The game is divided in 3 games because the plan of doing it was during a "hurry mood".
-1- The first level starts by showing us how Donkey Kong kidnaps _Lady_ giving the start of this little journey and main objecitve of the game. 
-Being the first level of the game, the have to show us the mechanics, they start by showing how the truss start bending and inclining. Right after this the let us now that the side mission or objectif is to know "How high can we get".
+The game is divided into 3 games because the plan of doing it was during a "hurry mood."
+The first level starts by showing us how Donkey Kong kidnaps _Lady_, giving the start of this little journey and the main objective of the game. 
+Being the first level of the game, they have to show us the mechanics; they start by showing how the truss starts bending and inclining. Right after this, they let us know that the side mission, or objective, is to know "How high can we get?" They waste no time showing you anything else, you will find out by yourself. All levels are based on the heigth, the only thing that changes is the way you have to get to beat Donkey Kong. 
 
 ## Gameplay
 
-It's considered to be one of the firsts platformers ever, even when the term wasn't even born. By that time, the US press used the term climbing game 
+It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.
 
 ## Controls
+
+The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
