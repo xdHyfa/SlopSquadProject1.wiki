@@ -15,4 +15,6 @@ https://www.youtube.com/watch?v=rYNMatF5hcU
 [***02 - Design***](https://github.com/xdHyfa/SlopSquadProject1/wiki/02-%E2%80%90-Design)  
 [***03 - UI***](https://github.com/xdHyfa/SlopSquadProject1/wiki/03-%E2%80%90-UI)  
 [***04 - Audio***](https://github.com/xdHyfa/SlopSquadProject1/wiki/04-%E2%80%90-Audio)  
-[***05 - Art***](https://github.com/xdHyfa/SlopSquadProject1/wiki/05-%E2%80%90-Art)
+[***05 - Art***](https://github.com/xdHyfa/SlopSquadProject1/wiki/05-%E2%80%90-Art)  
+  
+  https://app.bibguru.com/p/97958bc6-3e64-4cfa-bc32-83d85626bfb7
