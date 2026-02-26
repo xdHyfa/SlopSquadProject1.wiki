@@ -10,6 +10,7 @@ Donkey Kong was created by the Japanese enterprise NINTENDO with the intention t
 ### References
 (S/f). Atariage.com. Recuperado el 26 de febrero de 2026   
 >https://forums.atariage.com/topic/290059-donkey-kong-spinoff-and-inspired-games/  
-
-
+  
+(S/f-b). G2a.com. Recuperado el 26 de febrero de 2026  
+>https://www.g2a.com/news/glossary/what-is-a-platformer-game/
   
