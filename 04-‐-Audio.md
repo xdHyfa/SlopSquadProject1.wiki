@@ -11,6 +11,6 @@ How high can you get?:
 At the begining of each level, right before begining to play, showing the progress of each level.
   
 Hammer time!:  
-When you grab a hammer.
+When you grab a hammer.  
 https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
 ## Effects
