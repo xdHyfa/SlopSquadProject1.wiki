@@ -1,2 +1,3 @@
 ## Genre
+  Platformer
 ## History 
