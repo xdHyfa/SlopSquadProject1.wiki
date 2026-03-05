@@ -16,3 +16,6 @@ It's considered to be one of the first platformers ever, even when the term wasn
 
 The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
 ![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg)  
+
+## References
+https://www.reddit.com/r/cade/comments/szsavt/how_big_is_the_control_panel_on_donkey_kong/
