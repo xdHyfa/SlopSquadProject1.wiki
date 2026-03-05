@@ -15,3 +15,4 @@ It's considered to be one of the first platformers ever, even when the term wasn
 ## Controls
 
 The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
+![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg)  
