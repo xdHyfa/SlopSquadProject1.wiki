@@ -5,7 +5,7 @@ Right before the begining of the first stage, while Donkey Kong pulls the prince
 Stage introduction 2: [Audio](https://github.com/user-attachments/files/25767468/Stage-Introduction-2.wav)  
 Right before the begining of the first stage, after Donkey Kong is standing up top with the princess retained.  
 
-How high can you get?: [Audio](https://github.com/user-attachments/files/25767474/How-High-Can-You-Get_-_Game-Start_.wav)
+How high can you get?: [Audio](https://github.com/user-attachments/files/25767474/How-High-Can-You-Get_-_Game-Start_.wav)  
 At the begining of each stage, right before begining to play, showing the progress of each stage.
   
 Hammer time!: [Audio](https://github.com/user-attachments/files/25767492/Hammer-Time_.wav)  
