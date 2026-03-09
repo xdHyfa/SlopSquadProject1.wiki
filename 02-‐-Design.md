@@ -126,7 +126,7 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 This deadly level introduces moving platforms and bouncing springs, which the player has to avoid by predicting their movement and staying under them. The elevators add another layer of difficulty as falling to the bottom of the map means losing a life, and lateral platforming sections become more important on this stage. This is the only level in the game that doesn't have any hammer to destroy obstacles, making the player focus completely on dodging the springs and the fire spirits that spawn on this stage. 
   
 <img width="142" height="75" alt="image" src="https://github.com/user-attachments/assets/747a0745-46c2-4c60-a344-5e0352ebff2c" />
-<img width="145" height="80" alt="image" src="https://github.com/user-attachments/assets/676a96eb-c64a-4991-93f4-d29453f3ef26" />  
+<img width="394" height="203" alt="image" src="https://github.com/user-attachments/assets/f9bd9cf7-fc33-48aa-a91d-07ee9d833479" />  
 
 > Sprites for the Bouncing Springs and the elevator parts.
   
