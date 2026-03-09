@@ -1,15 +1,15 @@
 ## Music  
-|Name|Description|File|
+|Name|Description|File (WAV)|
 |----|-----------|----|
 |Stage introduction 1|Right before the begining of the first stage, while Donkey Kong pulls the princess up truss. |[Audio](https://github.com/user-attachments/files/25767461/Stage-Introduction-1.wav)|
 |Stage introduction 2|Right before the begining of the first stage, after Donkey Kong is standing up top with the princess retained.|[Audio](https://github.com/user-attachments/files/25767468/Stage-Introduction-2.wav)|
 |How high can you get?|At the begining of each stage, right before begining to play, showing the progress of each stage.|[Audio](https://github.com/user-attachments/files/25767474/How-High-Can-You-Get_-_Game-Start_.wav)|
 |Hammer time!|When you grab a hammer it's a theme that plays during it's usage time.|[Audio](https://github.com/user-attachments/files/25767492/Hammer-Time_.wav)|
-||||
-||||
-||||
-||||
-||||
+|Stage cleared 1|Plays after succesfully passing the first stage. |[Audio](https://github.com/user-attachments/files/25767454/Stage-Cleared-1.wav)|
+|Stage 1 Bricks|Plays during the entire gameplay of stage 1.|[Audio](https://github.com/user-attachments/files/25768488/Stage-1-Bricks.wav)|
+|Stage cleared 2|Plays after passing the second stage.|[Audio](https://github.com/user-attachments/files/25767570/Stage-Cleared-2.wav) |
+|Stage 2 Springboard|Plays during the gameplay of stage 2.|[Audio](https://github.com/user-attachments/files/25767606/Stage-2-Springboard.wav)|
+|Stage 3 Donkey Kong's liar|Plays during the entirety of the last stage.|[Audio](https://github.com/user-attachments/files/25767630/Stage-4-Donkey-Kong_s-Lair.wav) |
 ||||
 ||||
 ||||
