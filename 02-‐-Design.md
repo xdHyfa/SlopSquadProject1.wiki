@@ -36,8 +36,7 @@ The game is divided into 4 games because the plan of doing it was during a "hurr
 
 The first level starts by showing us how Donkey Kong kidnaps _Lady_, giving the start of this little journey and the main objective of the game.   
 
-<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/5fbccd14-e97b-49d2-9ad5-16939255c210" />          
-  
+<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/5fbccd14-e97b-49d2-9ad5-16939255c210" />  
 
 Being the first level of the game, they have to show us the mechanics; they start by showing how the truss starts bending and inclining. Right after this, they let us know that the side mission, or objective, is to know "How high can we get?" They waste no time showing you anything else, you will find out by yourself. All levels are based on the height, the only thing that changes is the path you have to take to reach Donkey Kong.     
 
