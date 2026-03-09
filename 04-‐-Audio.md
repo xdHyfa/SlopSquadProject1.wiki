@@ -39,24 +39,25 @@ https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
 ## Effects  
 
 Game startup: [Audio][Game-Startup.wav](https://github.com/user-attachments/files/25840262/Game-Startup.wav)  
-
+Sound that plays after initiating the game.
 
 Coin instered: [Audio][Coin-Inserted.wav](https://github.com/user-attachments/files/25840266/Coin-Inserted.wav)  
-
+Sound that plays after instering the coin into the arcade machine.
 
 Walking: [Audio][Walking.wav](https://github.com/user-attachments/files/25840271/Walking.wav)  
-
+Sound that the character makes while walking.
 
 SFX: [Audio][SFX.wav](https://github.com/user-attachments/files/25840277/SFX.wav)  
 
 
 Stomp: [Audio][Stomp.wav](https://github.com/user-attachments/files/25840285/Stomp.wav)  
-
+Sound that Donkey Kong makes as he moves.
 
 Fall: [Audio][Fall.wav](https://github.com/user-attachments/files/25840301/Fall.wav)  
+Sound that Donkey Kong makes after defeating him in the last stage, while he falls.
 
 Hammer Kill: [Audio][Hammer-Kill.wav](https://github.com/user-attachments/files/25840318/Hammer-Kill.wav)  
-
+SOund that plays after breaking a barrel or defeating a fire spirit.
 
 Bonus: [Audio](https://github.com/user-attachments/files/25767677/Bonus.wav)  
 Plays after grabbing a special object, like an umbrella or bag.  
@@ -64,10 +65,6 @@ Plays after grabbing a special object, like an umbrella or bag.
 Dead: [Audio](https://github.com/user-attachments/files/25767678/Dead.wav)  
 Sound that plays after losing a life.   
 
-###References  
+### References  
 Donkey Kong (Arcade) (gamerip) (1981) MP3 - download soundtracks for FREE! (s/f). Khinsider.com.  
 >http://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
-
-
-
-http://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
