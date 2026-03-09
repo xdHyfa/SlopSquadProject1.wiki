@@ -38,7 +38,10 @@ The only obstacles that appear in this stage are barrels and fire spirits. The b
 
 ### Level 2
  The second level that can appear
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/813a2b99-c376-4aac-a989-d56fec259b7a" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/813a2b99-c376-4aac-a989-d56fec259b7a" />  
+
+<img width="790" height="797" alt="image" src="https://github.com/user-attachments/assets/48ce48fd-9d31-4c11-8cbd-1b38b9eda203" />
+
 
 
 ## References
