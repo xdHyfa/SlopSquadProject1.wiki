@@ -35,11 +35,12 @@ Plays after defeating Donkey Kong, it's an alternative sound.
 Hurry!: [Audio](https://github.com/user-attachments/files/25767675/Hurry_.wav)  
 Plays when theplayer tales a ñong time to pass the level.
 
+https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
+## Effects  
+
+
 Bonus: [Audio](https://github.com/user-attachments/files/25767677/Bonus.wav)  
-Plays after grabbing a special object, like an umbrella or bag.
+Plays after grabbing a special object, like an umbrella or bag.  
 
 Dead: [Audio](https://github.com/user-attachments/files/25767678/Dead.wav)  
-Short theme that plays right after dying.
-
-https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
-## Effects
+Short theme that plays right after dying.  
