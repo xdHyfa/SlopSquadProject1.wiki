@@ -17,7 +17,8 @@ Gameplay: The character was designed specifically to jump over barrels and climb
 ![alt](https://preview.redd.it/the-original-1981-donkey-kong-arcade-have-two-different-v0-pyx21d749q5c1.png?auto=webp&s=90176cd9feb61790c31fa265d3c5d7aca55cae2d)
 ## Sprites  
 
-#Characters and Objects
+#Characters and Objects  
+
 <img width="252" height="526" alt="image" src="https://github.com/user-attachments/assets/cca66dc3-a359-4b03-921b-bc97a02586cd" />
 
   https://www.spriters-resource.com/arcade/dk/
