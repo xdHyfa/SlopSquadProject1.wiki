@@ -23,7 +23,7 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
 
 ## Controls
 
-The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP over the obstacles. The up and down directions for the joystick were used to go up or down the ladders found in-game.  
+The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP over the obstacles. The up and down directions for the joystick were used to go up or down the ladders found in-game. Another distinction from more modern platformer games is that once the jump button was pressed, the trajectory could not be influenced. For example, if the player presses the jump button while standing still, they would not be able to move while the character jumped upwards, and if it was pressed while moving sideways, it would move as a parabola with a set travel distance, regardless of the player input during the animation. 
 
 ![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg) 
 
