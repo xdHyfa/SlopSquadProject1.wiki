@@ -127,13 +127,24 @@ This deadly level introduces moving platforms and bouncing springs, which the pl
   
 
 ### Level 4  
-  
-The last possible stage that can be encountered in Donkey Kong is the one with the conveyor belts. This one uses a unique obstacle that is supposed to be a bag of rocks or sand, although it is often mistaken as a bowl of noodles. The level also introduces a new mechanic, the conveyor belt platforms. The platforms that end with a gear move the player and any obstacles on top of it towards the left or the right, which can be actually deduced from the direction of the gear's rotation. This is the only stage where Donkey Kong's hitbox and the oil barrel's flames can become actual threats, since the oil barrel is placed in between two platforms, and the conveyor belts can make the player fall on top of it. Similarly, Donkey Kong can defeat the player if the conveyor belt on the last platform moves him towards the player. The conveyor belts work randomly, changing the movement direction every so often.  
-
+   
 <img width="678" height="780" alt="image" src="https://github.com/user-attachments/assets/e6709ed3-874b-47ab-99ea-e60210d1f552" />
   
-> Overview of the "Conveyor Belts" Stage.  
+> Overview of the "Conveyor Belts" Stage.     
+  
 
+The last possible stage that can be encountered in Donkey Kong is the one with the conveyor belts. This one uses a unique obstacle that is supposed to be a bag of rocks or sand, although it is often mistaken as a bowl of noodles. The level also introduces a new mechanic, the conveyor belt platforms. The platforms that end with a gear move the player and any obstacles on top of it towards the left or the right, which can be actually deduced from the direction of the gear's rotation.   
+   
+This is the only stage where Donkey Kong's hitbox and the oil barrel's flames can become actual threats, since the oil barrel is placed in between two platforms, and the conveyor belts can make the player fall on top of it. Similarly, Donkey Kong can defeat the player if the conveyor belt on the last platform moves him towards the player. The conveyor belts work randomly, changing the movement direction every so often.  
+  
+<img width="180" height="88" alt="image" src="https://github.com/user-attachments/assets/bab2e444-7241-4b71-813c-fbff0095d29b" /  
+<img width="326" height="52" alt="image" src="https://github.com/user-attachments/assets/a374d4ee-d1ef-48bf-a9e5-76dfcec27b3e" />  
+
+>> Sprites for the Gears 
+
+
+that mark the conveyor belt platforms and the new Rocks Obstacle.
+  
   
 ### Collision Layout    
 
