@@ -21,12 +21,15 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
 
 ## Controls
 
-The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
+The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP over the obstacles. The up and down directions for the joystick were used to go up or down the ladders found in-game.  
+
 ![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg) 
 
 ## Level analysis
 
 The game is divided into 4 games because the plan of doing it was during a "hurry mood." The first level is always the one we all know, with the red tilted platforms. After this one, the game alternates endlessly between the four different stages until the player runs out of lives.  
+  
+  
 
 <img width="907" height="256" alt="image" src="https://github.com/user-attachments/assets/90b6b40d-3fb9-46a0-b58c-002181275b97" />  
   
@@ -63,8 +66,19 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 
 ### Level 3  
   
-<img width="697" height="785" alt="image" src="https://github.com/user-attachments/assets/c49e5a22-02a0-4c07-9f79-6cb7c587906c" />
+<img width="697" height="785" alt="image" src="https://github.com/user-attachments/assets/c49e5a22-02a0-4c07-9f79-6cb7c587906c" />  
 
+
+  
+
+### Level 4  
+
+  
+### Collision Layout  
+Throughout the different levels, the collision layouts are really similar, as all enemies/obstacles have a low hitbox that the player can jump over with relative ease, with the exception of the springs, which bounce up and down frenetically. The platforms the players stand on tend to be either copmpletely flat or with gradual slopes, which can be walked up and down without getting stuck or needing to jump. Donkey Kong also has a hitbox, acting as another obstacle that can harm the player.   
+  
+There are some other instant 
+  
 
 ## References
 https://www.reddit.com/r/cade/comments/szsavt/how_big_is_the_control_panel_on_donkey_kong/
