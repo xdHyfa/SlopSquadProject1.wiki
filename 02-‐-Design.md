@@ -20,7 +20,7 @@ The controls on this game were so simple given the tech at that time. You just h
 
 ## Level analysis
 
-The game is divided into 4 games because the plan of doing it was during a "hurry mood."
+The game is divided into 4 games because the plan of doing it was during a "hurry mood." The first level is always the one we all know, with the red tilted platforms. After this one, the game alternates endlessly between the four different stages until the player runs out of lives.
 
 ### Level 1
 
@@ -37,7 +37,9 @@ The only obstacles that appear in this stage are barrels and fire spirits. The b
 <img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />  
 
 ### Level 2
- 
+ The second level that can appear
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/813a2b99-c376-4aac-a989-d56fec259b7a" />
+
 
 ## References
 https://www.reddit.com/r/cade/comments/szsavt/how_big_is_the_control_panel_on_donkey_kong/
