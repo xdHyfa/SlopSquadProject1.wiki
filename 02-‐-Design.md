@@ -116,6 +116,8 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 > Sprites for the different fire spirits from this stage.  
 
 ### Level 3  
+
+This deadly level introduces moving platforms and bouncing springs, which the player has to avoid by predicting their movement and staying under them. The elevators add another layer of difficulty as falling to the bottom of the map means losing a life, and lateral platforming sections become more important on this stage. This is the only level in the game that doesn't have any hammer to destroy obstacles, making the player focus completely on dodging the springs and the fire spirits that spawn on this stage. 
   
 <img width="697" height="785" alt="image" src="https://github.com/user-attachments/assets/c49e5a22-02a0-4c07-9f79-6cb7c587906c" />  
 
@@ -126,6 +128,8 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 
 ### Level 4  
   
+The last possible stage that can be encountered in Donkey Kong is the one with the conveyor belts. This one uses a unique obstacle that is supposed to be a bag of rocks or sand, although it is often mistaken as a bowl of noodles. The level also introduces a new mechanic, the conveyor belt platforms. The platforms that end with a gear move the player and any obstacles on top of it towards the left or the right, which can be actually deduced from the direction of the gear's rotation. This is the only stage where Donkey Kong's hitbox and the oil barrel's flames can become actual threats, since the oil barrel is placed in between two platforms, and the conveyor belts can make the player fall on top of it. Similarly, Donkey Kong can defeat the player if the conveyor belt on the last platform moves him towards the player. The conveyor belts work randomly, changing the movement direction every so often.  
+
 <img width="678" height="780" alt="image" src="https://github.com/user-attachments/assets/e6709ed3-874b-47ab-99ea-e60210d1f552" />
   
 > Overview of the "Conveyor Belts" Stage.  
