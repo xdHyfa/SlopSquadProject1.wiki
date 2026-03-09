@@ -4,7 +4,9 @@ The game is set on a construction site in New York City. Of course the villain i
 to the extreme, even nowadays.
 ## Gameplay
 
-It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.
+It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.  
+
+The game also has a scoreboard, and you can gain points by jumping over obstacles, picking up various items dropped by the lady, like her umbrella or her purse, or by destroying the obstacles with the hammer. There is also a point bonus that decreases as time passes in each level. This mechanic works as an alternate objective for more experienced players, and it also encourages competition between players.
 
 ## Controls
 
