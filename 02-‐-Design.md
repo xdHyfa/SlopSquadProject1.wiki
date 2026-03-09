@@ -4,7 +4,7 @@ The game is set on a construction site in New York City. Of course the villain i
 
 ## Level analysis
 
-The game is divided into 3 games because the plan of doing it was during a "hurry mood."
+The game is divided into 4 games because the plan of doing it was during a "hurry mood."
 
 ### Level 1
 
