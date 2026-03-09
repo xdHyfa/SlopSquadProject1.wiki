@@ -16,9 +16,9 @@
 
 
 ## Effects  
-||||
+|Name|Description|File (WAV)|
 |-----|
-||||
+|Game startup|Sound that plays after initiating the game.|[Audio][Game-Startup.wav](https://github.com/user-attachments/files/25840262/Game-Startup.wav) |
 ||||
 ||||
 ||||
