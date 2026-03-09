@@ -20,5 +20,9 @@ Gameplay: The character was designed specifically to jump over barrels and climb
 ### Characters and Objects  
 <img width="252" height="526" alt="image" src="https://github.com/user-attachments/assets/cca66dc3-a359-4b03-921b-bc97a02586cd" />
 
+### Title Screen
+<img width="936" height="288" alt="image" src="https://github.com/user-attachments/assets/3f6a9397-793e-4509-af84-0c0100eed4b1" />
+
+
   https://www.spriters-resource.com/arcade/dk/
 ## Level art
