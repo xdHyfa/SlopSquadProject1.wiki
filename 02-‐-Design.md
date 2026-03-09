@@ -1,6 +1,15 @@
 ## Narrative structure
 
-The game is set on a construction site in New York City. Of course the villain is Donkey Kong. The hero that will be controlled by the player was originally unnamed in the Japanese arcade version but will afterwards be named Jumpman in the US version and then changed to Mario. This hero works as a carpenter and has as his objective to save _Lady_, later named Pauline, a girl kidnapped by the big Donkey Kong. It's the first game using the narrative construction of a lady or a princess that will need her hero to be saved and will be pushed to the extreme, even nowadays.
+The game is set on a construction site in New York City. Of course the villain is Donkey Kong. The hero that will be controlled by the player was originally unnamed in the Japanese arcade version but will afterwards be named Jumpman in the US version and then changed to Mario. This hero works as a carpenter and has as his objective to save _Lady_, later named Pauline, a girl kidnapped by the big Donkey Kong. It's the first game using the narrative construction of a lady or a princess that will need her hero to be saved and will be pushed 
+to the extreme, even nowadays.
+## Gameplay
+
+It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.
+
+## Controls
+
+The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
+![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg) 
 
 ## Level analysis
 
@@ -16,16 +25,7 @@ Being the first level of the game, they have to show us the mechanics; they star
 
 The only obstacles that appear in this stage are barrels and fire spirits. The barrels are thrown at a random but almost constant rate by Donkey Kong, and they can either fall down normally following the slopes, or they can erratically fall through the platforms at any time. Once a special, blue barrel reaches the first platform, an oil barrel is lit on fire, and two flame spirits are able to spawn. This type of enemy moves quickly from side to side and can also climb up the ladders, forcing the player to get to higher floors as the game goes on. 
 ### Level 2
-
-
-## Gameplay
-
-It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.
-
-## Controls
-
-The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
-![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg)  
+ 
 
 ## References
 https://www.reddit.com/r/cade/comments/szsavt/how_big_is_the_control_panel_on_donkey_kong/
