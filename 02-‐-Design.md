@@ -23,7 +23,8 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
   
 ### Gameplay Elements    
 
-The different game objects and their states that can be found in-game are the following:
+The different game objects and their states that can be found in-game are the following: 
+
 
 ### Player Character    
   
