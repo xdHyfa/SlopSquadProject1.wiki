@@ -4,7 +4,7 @@ The game is set on a construction site in New York City. Of course, the villain 
 to the extreme, even nowadays.  
  
 <img width="250" height="323" alt="image" src="https://github.com/user-attachments/assets/6563d05a-01da-4a39-a793-8bceb7fbe462" />
-
+<
 ## Gameplay
 
 It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.  
@@ -14,7 +14,7 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
 
 <img width="161" height="102" alt="image" src="https://github.com/user-attachments/assets/38416fa1-3c90-43fc-86ae-08ec736809d5" />
   
-`test`  
+>Different items that can be picked up in-game.  
 
 ## Controls
 
@@ -26,13 +26,14 @@ The controls on this game were so simple given the tech at that time. You just h
 The game is divided into 4 games because the plan of doing it was during a "hurry mood." The first level is always the one we all know, with the red tilted platforms. After this one, the game alternates endlessly between the four different stages until the player runs out of lives.  
 
 <img width="907" height="256" alt="image" src="https://github.com/user-attachments/assets/90b6b40d-3fb9-46a0-b58c-002181275b97" />  
+  
+> The four different stages found in Donkey Kong. 
 
 ### Level 1
 
 The first level starts by showing us how Donkey Kong kidnaps _Lady_, giving the start of this little journey and the main objective of the game.   
 
-<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/5fbccd14-e97b-49d2-9ad5-16939255c210" />         
-  
+<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/5fbccd14-e97b-49d2-9ad5-16939255c210" />          
 
 Being the first level of the game, they have to show us the mechanics; they start by showing how the truss starts bending and inclining. Right after this, they let us know that the side mission, or objective, is to know "How high can we get?" They waste no time showing you anything else, you will find out by yourself. All levels are based on the height, the only thing that changes is the path you have to take to reach Donkey Kong.     
 
@@ -40,7 +41,8 @@ Being the first level of the game, they have to show us the mechanics; they star
 The only obstacles that appear in this stage are barrels and fire spirits. The barrels are thrown at a random but almost constant rate by Donkey Kong, and they can either fall down normally following the slopes, or they can erratically fall through the platforms at any time. Once a special, blue barrel reaches the first platform, an oil barrel is lit on fire, and two flame spirits are able to spawn. This type of enemy moves quickly from side to side and can also climb up the ladders, forcing the player to get to higher floors as the game goes on. 
   
 <img width="67" height="97" alt="image" src="https://github.com/user-attachments/assets/029d65a0-52ee-4791-ae1d-6f91f80d3067" />
-<img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />  
+<img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />    
+> Sprites for the different barrel obstacles, the Fire spirits and the oil barrel that spawns these enemies.
 
 ### Level 2
 The second level that can appear is the one with the blue platforms. This is actually the only stage where you are able to defeat Donkey Kong and save the princess, and it is also the only one where getting to the top is not the main goal. Instead, in order to progress to the next level, the player has to press the eight buttons that appear in this level, two located on each platform. Once they have been all pressed by walking on top of them, the platform Donkey Kong is standing on is destroyed, and Donkey Kong falls down to the bottom, leaving Jumpman able to save the girl.   
