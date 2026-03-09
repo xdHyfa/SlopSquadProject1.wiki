@@ -38,9 +38,28 @@ Plays when the player takes a long time to pass the level.
 https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
 ## Effects  
 
+Game startup: [Audio][Game-Startup.wav](https://github.com/user-attachments/files/25840262/Game-Startup.wav)  
+
+
+Coin instered: [Audio][Coin-Inserted.wav](https://github.com/user-attachments/files/25840266/Coin-Inserted.wav)  
+
+
+Walking: [Audio][Walking.wav](https://github.com/user-attachments/files/25840271/Walking.wav)  
+
+
+SFX: [Audio][SFX.wav](https://github.com/user-attachments/files/25840277/SFX.wav)  
+
+
+Stomp: [Audio][Stomp.wav](https://github.com/user-attachments/files/25840285/Stomp.wav)  
+
+
+Fall: [Audio][Fall.wav](https://github.com/user-attachments/files/25840301/Fall.wav)  
+
+Hammer Kill: [Audio][Hammer-Kill.wav](https://github.com/user-attachments/files/25840318/Hammer-Kill.wav)  
+
 
 Bonus: [Audio](https://github.com/user-attachments/files/25767677/Bonus.wav)  
 Plays after grabbing a special object, like an umbrella or bag.  
 
 Dead: [Audio](https://github.com/user-attachments/files/25767678/Dead.wav)  
-Short theme that plays right after dying.  
+Sound that plays after losing a life.  
