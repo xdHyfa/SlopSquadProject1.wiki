@@ -20,7 +20,9 @@ The controls on this game were so simple given the tech at that time. You just h
 
 ## Level analysis
 
-The game is divided into 4 games because the plan of doing it was during a "hurry mood." The first level is always the one we all know, with the red tilted platforms. After this one, the game alternates endlessly between the four different stages until the player runs out of lives.
+The game is divided into 4 games because the plan of doing it was during a "hurry mood." The first level is always the one we all know, with the red tilted platforms. After this one, the game alternates endlessly between the four different stages until the player runs out of lives.  
+
+<img width="907" height="256" alt="image" src="https://github.com/user-attachments/assets/50c4df79-034f-4bd8-a63c-c4531993f94d" />
 
 ### Level 1
 
