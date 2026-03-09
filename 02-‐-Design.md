@@ -46,7 +46,8 @@ Being the first level of the game, they have to show us the mechanics; they star
 The only obstacles that appear in this stage are barrels and fire spirits. The barrels are thrown at a random but almost constant rate by Donkey Kong, and they can either fall down normally following the slopes, or they can erratically fall through the platforms at any time. Once a special, blue barrel reaches the first platform, an oil barrel is lit on fire, and two flame spirits are able to spawn. This type of enemy moves quickly from side to side and can also climb up the ladders, forcing the player to get to higher floors as the game goes on. 
   
 <img width="67" height="97" alt="image" src="https://github.com/user-attachments/assets/029d65a0-52ee-4791-ae1d-6f91f80d3067" />
-<img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />    
+<img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />      
+
 > Sprites for the different barrel obstacles, the Fire spirits and the oil barrel that spawns these enemies.
 
 ### Level 2
