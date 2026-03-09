@@ -62,4 +62,12 @@ Bonus: [Audio](https://github.com/user-attachments/files/25767677/Bonus.wav)
 Plays after grabbing a special object, like an umbrella or bag.  
 
 Dead: [Audio](https://github.com/user-attachments/files/25767678/Dead.wav)  
-Sound that plays after losing a life.  
+Sound that plays after losing a life.   
+
+###References  
+Donkey Kong (Arcade) (gamerip) (1981) MP3 - download soundtracks for FREE! (s/f). Khinsider.com.  
+>http://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
+
+
+
+http://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
