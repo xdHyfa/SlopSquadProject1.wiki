@@ -13,17 +13,57 @@ to the extreme, even nowadays.
 It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.  
 <img width="240" height="125" alt="image" src="https://github.com/user-attachments/assets/fa090c2f-d51f-404b-8544-ba4e22674c97" />  
 
->Donkey Kong with the kidnapped lady.  
+>Donkey Kong with the kidnapped lady.   
 
 The game also has a scoreboard, and you can gain points by jumping over obstacles, picking up various items dropped by the lady, like her umbrella, her hat or her purse, or by destroying the obstacles with the hammer. There is also a point bonus that decreases as time passes in each level. This mechanic works as an alternate objective for more experienced players, and it also encourages competition between players.  
 
 <img width="161" height="102" alt="image" src="https://github.com/user-attachments/assets/38416fa1-3c90-43fc-86ae-08ec736809d5" />
   
->Different items that can be picked up in-game.  
+>Different items that can be picked up in-game.    
+  
+### Gameplay Elements  
+
+### Player Character  
+
+* Movement: Left and Right to walk across plaforms. Up and down to climb ladders.  
+   
+* Jump: Fixed length jump used to avoid hazards and to cross gaps.  
+  
+* Hammer Power-up State: For a short time after picking up a hammer, the player can destroy hazards when colliding with them.  
+  
+* Death Condition: If the player collides with any hazard or falls off, they lose a life and the level is restarted.  
+  
+### Non-player characters  
+
+* Donkey Kong: He cycles through idle animations and throwing barrels.   
+
+* Barrels: They roll down the slopes and sometimes go down ladders.  
+
+* Fire spirits: They move alongside platforms and can climb ladders.  
+
+### Environment and room objects  
+
+* Platforms: They can be sloped or flat. The character and the obstacles can move on top of them.  
+
+* Ladders: They can be climbed.   
+
+* Oil barrel: It is lit by a blue barrel or it spawns already lit in the converor belt stage. The fire can harm the player, and fire spirits spawn from it.  
+
+### Scoring system  
+
+Points are earned by:   
+
+* Jumping over Barrels and fire spirits.   
+
+* Destroying obstacles with the hammer.  
+
+* Completing the stage quickly enough (Bonus Timer).  
+
+* Picking up items and interacting with the buttons.
 
 ## Controls
 
-The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP over the obstacles. The up and down directions for the joystick were used to go up or down the ladders found in-game. Another distinction from more modern platformer games is that once the jump button was pressed, the trajectory could not be influenced. For example, if the player presses the jump button while standing still, they would not be able to move while the character jumped upwards, and if it was pressed while moving sideways, it would move as a parabola with a set travel distance, regardless of the player input during the animation. 
+The controls on this game were overly simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP over the obstacles. The up and down directions for the joystick were used to go up or down the ladders found in-game. Another distinction from more modern platformer games is that once the jump button was pressed, the trajectory could not be influenced. For example, if the player presses the jump button while standing still, they would not be able to move while the character jumped upwards, and if it was pressed while moving sideways, it would move as a parabola with a set travel distance, regardless of the player input during the animation. 
 
 ![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/design/controlpanel.jpg) 
 
@@ -35,7 +75,8 @@ The game is divided into 4 games because the plan of doing it was during a "hurr
 
 <img width="907" height="256" alt="image" src="https://github.com/user-attachments/assets/90b6b40d-3fb9-46a0-b58c-002181275b97" />  
   
-> The four different stages found in Donkey Kong. 
+> The four different stages found in Donkey Kong.   
+  
 
 ### Level 1
 
