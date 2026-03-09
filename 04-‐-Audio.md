@@ -33,7 +33,7 @@ Another happy ending: [Audio](https://github.com/user-attachments/files/25767670
 Plays after defeating Donkey Kong, it's an alternative sound.
 
 Hurry!: [Audio](https://github.com/user-attachments/files/25767675/Hurry_.wav)  
-Plays when theplayer tales a ñong time to pass the level.
+Plays when the player takes a long time to pass the level.
 
 https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
 ## Effects  
