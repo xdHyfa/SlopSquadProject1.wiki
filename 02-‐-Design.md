@@ -40,7 +40,7 @@ The only obstacles that appear in this stage are barrels and fire spirits. The b
 <img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/57f4b413-574c-4a70-a7ec-f9d10117cfdd" />  
 
 ### Level 2
-The second level that can appear is the one with the blue platforms. This is actually the only stage where you are able to defeat Donkey Kong and save the princess. There are eight buttons that appear in this level, two on each platform. Once they have been all pressed by walking on top of them, the platform Donkey Kong is standing on is destroyed, and Donkey Kong falls down to the bottom, leaving Jumpman able to save the girl.   
+The second level that can appear is the one with the blue platforms. This is actually the only stage where you are able to defeat Donkey Kong and save the princess, and it is also the only one where getting to the top is not the main goal. Instead, in order to progress to the next level, the player has to press the eight buttons that appear in this level, two located on each platform. Once they have been all pressed by walking on top of them, the platform Donkey Kong is standing on is destroyed, and Donkey Kong falls down to the bottom, leaving Jumpman able to save the girl.   
    
 <img width="790" height="797" alt="image" src="https://github.com/user-attachments/assets/48ce48fd-9d31-4c11-8cbd-1b38b9eda203" />
   
