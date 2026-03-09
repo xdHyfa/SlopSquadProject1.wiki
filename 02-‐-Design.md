@@ -24,8 +24,6 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
 ### Gameplay Elements  
 
 ### Player Character    
-
-<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/f9e8a81d-8c98-49b2-8872-5460d70c0e86" />  
   
 * Movement: Left and Right to walk across plaforms. Up and down to climb ladders.  
    
@@ -34,7 +32,9 @@ The game also has a scoreboard, and you can gain points by jumping over obstacle
 * Hammer Power-up State: For a short time after picking up a hammer, the player can destroy hazards when colliding with them.  
   
 * Death Condition: If the player collides with any hazard or falls off, they lose a life and the level is restarted.  
-  
+   
+<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/f9e8a81d-8c98-49b2-8872-5460d70c0e86" />    
+
 ### Non-player characters  
 
 * Donkey Kong: He cycles through idle animations and throwing barrels.   
