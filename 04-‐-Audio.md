@@ -1,6 +1,6 @@
 ## Music  
 |Name|Description|File (WAV)|
-|----|-----------|----|
+|----|-----------|----------|
 |Stage introduction 1|Right before the begining of the first stage, while Donkey Kong pulls the princess up truss. |[Audio](https://github.com/user-attachments/files/25767461/Stage-Introduction-1.wav)|
 |Stage introduction 2|Right before the begining of the first stage, after Donkey Kong is standing up top with the princess retained.|[Audio](https://github.com/user-attachments/files/25767468/Stage-Introduction-2.wav)|
 |How high can you get?|At the begining of each stage, right before begining to play, showing the progress of each stage.|[Audio](https://github.com/user-attachments/files/25767474/How-High-Can-You-Get_-_Game-Start_.wav)|
@@ -10,13 +10,14 @@
 |Stage cleared 2|Plays after passing the second stage.|[Audio](https://github.com/user-attachments/files/25767570/Stage-Cleared-2.wav) |
 |Stage 2 Springboard|Plays during the gameplay of stage 2.|[Audio](https://github.com/user-attachments/files/25767606/Stage-2-Springboard.wav)|
 |Stage 3 Donkey Kong's liar|Plays during the entirety of the last stage.|[Audio](https://github.com/user-attachments/files/25767630/Stage-4-Donkey-Kong_s-Lair.wav) |
-||||
-||||
-||||
+|A happy ending|Plays after defeating Donkey Kong, it's an alternative sound.|[Audio](https://github.com/user-attachments/files/25767669/A-Happy-Ending.wav)|
+|Another happy ending|Plays after defeating Donkey Kong, it's an alternative sound.|[Audio](https://github.com/user-attachments/files/25767670/Another-Happy-Ending.wav)|
+|Hurry!|Plays when the player takes a long time to pass the level.|[Audio](https://github.com/user-attachments/files/25767675/Hurry_.wav)|
 
 
 ## Effects  
 ||||
+|-----|
 ||||
 ||||
 ||||
