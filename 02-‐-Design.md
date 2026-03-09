@@ -137,13 +137,10 @@ The last possible stage that can be encountered in Donkey Kong is the one with t
    
 This is the only stage where Donkey Kong's hitbox and the oil barrel's flames can become actual threats, since the oil barrel is placed in between two platforms, and the conveyor belts can make the player fall on top of it. Similarly, Donkey Kong can defeat the player if the conveyor belt on the last platform moves him towards the player. The conveyor belts work randomly, changing the movement direction every so often.  
   
-<img width="180" height="88" alt="image" src="https://github.com/user-attachments/assets/bab2e444-7241-4b71-813c-fbff0095d29b" /  
+<img width="107" height="53" alt="image" src="https://github.com/user-attachments/assets/cd7e61b6-01f0-4a0d-80c4-4844aeb46429" />  
 <img width="326" height="52" alt="image" src="https://github.com/user-attachments/assets/a374d4ee-d1ef-48bf-a9e5-76dfcec27b3e" />  
 
->> Sprites for the Gears 
-
-
-that mark the conveyor belt platforms and the new Rocks Obstacle.
+>> Sprites for the Gears that mark the conveyor belt platforms and the new Rocks Obstacle.
   
   
 ### Collision Layout    
