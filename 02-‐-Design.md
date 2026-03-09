@@ -41,7 +41,7 @@ The first level starts by showing us how Donkey Kong kidnaps _Lady_, giving the 
 
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/5fbccd14-e97b-49d2-9ad5-16939255c210" />  
    
-> Overview of the first level.  
+> Overview of the "Barrels" Stage.  
 
 Being the first level of the game, they have to show us the mechanics; they start by showing how the truss starts bending and inclining. Right after this, they let us know that the side mission, or objective, is to know "How high can we get?" They waste no time showing you anything else, you will find out by yourself. All levels are based on the height, the only thing that changes is the path you have to take to reach Donkey Kong.     
 
@@ -56,8 +56,11 @@ The only obstacles that appear in this stage are barrels and fire spirits. The b
 ### Level 2
 The second level that can appear is the one with the blue platforms. This is actually the only stage where you are able to defeat Donkey Kong and save the princess, and it is also the only one where getting to the top is not the main goal. Instead, in order to progress to the next level, the player has to press the eight buttons that appear in this level, two located on each platform. Once they have been all pressed by walking on top of them, the platform Donkey Kong is standing on is destroyed, and Donkey Kong falls down to the bottom, leaving Jumpman able to save the girl.   
    
-<img width="790" height="797" alt="image" src="https://github.com/user-attachments/assets/48ce48fd-9d31-4c11-8cbd-1b38b9eda203" />
+<img width="790" height="797" alt="image" src="https://github.com/user-attachments/assets/48ce48fd-9d31-4c11-8cbd-1b38b9eda203" />    
+
+> Overview of the "Rivets" Stage.
   
+
 On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies that spawn are another type of fire spirits, which can also be destroyed with the hammers that spawn on the map.  
 
 <img width="81" height="123" alt="image" src="https://github.com/user-attachments/assets/26cd1a6e-c67a-4d7f-964c-13a533b6d2e1" />
@@ -68,12 +71,16 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
   
 <img width="697" height="785" alt="image" src="https://github.com/user-attachments/assets/c49e5a22-02a0-4c07-9f79-6cb7c587906c" />  
 
+  
+> Overview of the "Elevators" Stage.  
 
   
 
 ### Level 4  
   
 <img width="678" height="780" alt="image" src="https://github.com/user-attachments/assets/e6709ed3-874b-47ab-99ea-e60210d1f552" />
+  
+> Overview of the "Conveyor Belts" Stage.  
 
   
 ### Collision Layout    
