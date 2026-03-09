@@ -11,7 +11,9 @@ to the extreme, even nowadays.
 ## Gameplay
 
 It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.  
-<img width="240" height="125" alt="image" src="https://github.com/user-attachments/assets/fa090c2f-d51f-404b-8544-ba4e22674c97" />
+<img width="240" height="125" alt="image" src="https://github.com/user-attachments/assets/fa090c2f-d51f-404b-8544-ba4e22674c97" />  
+
+>Donkey Kong with the kidnapped lady.  
 
 The game also has a scoreboard, and you can gain points by jumping over obstacles, picking up various items dropped by the lady, like her umbrella, her hat or her purse, or by destroying the obstacles with the hammer. There is also a point bonus that decreases as time passes in each level. This mechanic works as an alternate objective for more experienced players, and it also encourages competition between players.  
 
