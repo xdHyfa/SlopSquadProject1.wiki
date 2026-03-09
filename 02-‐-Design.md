@@ -116,16 +116,21 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 > Sprites for the different fire spirits from this stage.  
 
 ### Level 3  
-
-This deadly level introduces moving platforms and bouncing springs, which the player has to avoid by predicting their movement and staying under them. The elevators add another layer of difficulty as falling to the bottom of the map means losing a life, and lateral platforming sections become more important on this stage. This is the only level in the game that doesn't have any hammer to destroy obstacles, making the player focus completely on dodging the springs and the fire spirits that spawn on this stage. 
   
 <img width="697" height="785" alt="image" src="https://github.com/user-attachments/assets/c49e5a22-02a0-4c07-9f79-6cb7c587906c" />  
 
   
-> Overview of the "Elevators" Stage.  
-
+> Overview of the "Elevators" Stage.    
   
 
+This deadly level introduces moving platforms and bouncing springs, which the player has to avoid by predicting their movement and staying under them. The elevators add another layer of difficulty as falling to the bottom of the map means losing a life, and lateral platforming sections become more important on this stage. This is the only level in the game that doesn't have any hammer to destroy obstacles, making the player focus completely on dodging the springs and the fire spirits that spawn on this stage. 
+  
+<img width="142" height="75" alt="image" src="https://github.com/user-attachments/assets/747a0745-46c2-4c60-a344-5e0352ebff2c" />
+<img width="145" height="80" alt="image" src="https://github.com/user-attachments/assets/676a96eb-c64a-4991-93f4-d29453f3ef26" />  
+
+> Sprites for the Bouncing Springs and the elevator parts.
+  
+  
 ### Level 4  
    
 <img width="678" height="780" alt="image" src="https://github.com/user-attachments/assets/e6709ed3-874b-47ab-99ea-e60210d1f552" />
@@ -140,7 +145,7 @@ This is the only stage where Donkey Kong's hitbox and the oil barrel's flames ca
 <img width="107" height="53" alt="image" src="https://github.com/user-attachments/assets/cd7e61b6-01f0-4a0d-80c4-4844aeb46429" />  
 <img width="326" height="52" alt="image" src="https://github.com/user-attachments/assets/a374d4ee-d1ef-48bf-a9e5-76dfcec27b3e" />  
 
->> Sprites for the Gears that mark the conveyor belt platforms and the new Rocks Obstacle.
+> Sprites for the Gears that mark the conveyor belt platforms and the new Rocks Obstacle.
   
   
 ### Collision Layout    
