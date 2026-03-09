@@ -75,9 +75,9 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 
   
 ### Collision Layout  
-Throughout the different levels, the collision layouts are really similar, as all enemies/obstacles have a low hitbox that the player can jump over with relative ease, with the exception of the springs, which bounce up and down frenetically. The platforms the players stand on tend to be either copmpletely flat or with gradual slopes, which can be walked up and down without getting stuck or needing to jump. Donkey Kong also has a hitbox, acting as another obstacle that can harm the player.   
+Throughout the different levels, the collision layouts are really similar, as all enemies/obstacles have a low hitbox that the player can jump over with relative ease, with the exception of the springs, which bounce up and down frenetically. The platforms the players stand on tend to be either completely flat or with gradual slopes, which can be walked up and down without getting stuck or needing to jump. Donkey Kong also has a hitbox, acting as another obstacle that can harm the player.   
   
-There are some other instant 
+There are some other special collisions, like the one with the floor with the moving platforms, which triggers a player death when it collides with it, since the player is unable to jump back up to the rest of the level from that point.  The same hitbox is used with the machines at both ends of the rising and lowering platforms.  
   
 
 ## References
