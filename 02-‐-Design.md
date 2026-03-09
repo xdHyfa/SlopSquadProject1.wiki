@@ -3,8 +3,10 @@
 The game is set on a construction site in New York City. Of course, the villain is Donkey Kong. The hero that will be controlled by the player was originally unnamed in the Japanese arcade version but will afterwards be named Jumpman in the US version and then changed to Mario. This hero works as a carpenter and has as his objective to save _Lady_, later named Pauline, a girl kidnapped by the big Donkey Kong. It's the first game using the narrative construction of a lady or a princess that will need her hero to be saved and will be pushed 
 to the extreme, even nowadays.  
  
-<img width="250" height="323" alt="image" src="https://github.com/user-attachments/assets/6563d05a-01da-4a39-a793-8bceb7fbe462" />
-<
+<img width="250" height="323" alt="image" src="https://github.com/user-attachments/assets/6563d05a-01da-4a39-a793-8bceb7fbe462" />  
+>Cover art for the domestic version of Donkey Kong. 
+  
+
 ## Gameplay
 
 It's considered to be one of the first platformers ever, even when the term wasn't even born. By that time, the US press used the term "climbing game." In these levels, you simply have to get up there and save your girl, but it's not that simple, you have to get through a lot of blockages like barrels going down the ramps or objects that Donkey Kong will be throwing at you directly. Thankfully, you have a positive mechanic, a hammer that gives you something like invincibility during a lapse of time by destroying everything that crosses your path between you and your _Lady_.  
