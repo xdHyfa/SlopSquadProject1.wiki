@@ -4,6 +4,7 @@ The game is set on a construction site in New York City. Of course, the villain 
 to the extreme, even nowadays.  
  
 <img width="250" height="323" alt="image" src="https://github.com/user-attachments/assets/6563d05a-01da-4a39-a793-8bceb7fbe462" />  
+
 >Cover art for the domestic version of Donkey Kong. 
   
 
