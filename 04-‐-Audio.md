@@ -17,15 +17,16 @@
 
 ## Effects  
 |Name|Description|File (WAV)|
-|-----|
-|Game startup|Sound that plays after initiating the game.|[Audio][Game-Startup.wav](https://github.com/user-attachments/files/25840262/Game-Startup.wav) |
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|----|-----------|----------|
+|Game startup|Sound that plays after initiating the game.|[Audio][Game-Startup.wav](https://github.com/user-attachments/files/25840262/Game-Startup.wav)|
+|Coin inserted|Sound that plays after inserting the coin into the arcade machine.|[Audio][Coin-Inserted.wav](https://github.com/user-attachments/files/25840266/Coin-Inserted.wav)|
+|Walking|Sound that the character makes while walking.|[Audio][Walking.wav](https://github.com/user-attachments/files/25840271/Walking.wav)|
+|SFX|nosequeponer|[Audio][SFX.wav](https://github.com/user-attachments/files/25840277/SFX.wav)|
+|Stomp|Sound that Donkey Kong makes as he moves.|[Audio][Stomp.wav](https://github.com/user-attachments/files/25840285/Stomp.wav)|
+|Fall|Sound that Donkey Kong makes after defeating him in the last stage, while he falls.|[Audio][Fall.wav](https://github.com/user-attachments/files/25840301/Fall.wav)|
+|Hammer Kill|Sound that plays after breaking a barrel or defeating a fire spirit.|[Audio][Hammer-Kill.wav](https://github.com/user-attachments/files/25840318/Hammer-Kill.wav)|
+|Bonus|Plays after grabbing a special object, like an umbrella or bag.|[Audio](https://github.com/user-attachments/files/25767677/Bonus.wav)|
+|Dead|Sound that plays after losing a life.|[Audio](https://github.com/user-attachments/files/25767678/Dead.wav)|
 
 
 ### References  
