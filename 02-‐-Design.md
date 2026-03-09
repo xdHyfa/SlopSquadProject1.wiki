@@ -13,7 +13,8 @@ It's considered to be one of the first platformers ever, even when the term wasn
 The game also has a scoreboard, and you can gain points by jumping over obstacles, picking up various items dropped by the lady, like her umbrella, her hat or her purse, or by destroying the obstacles with the hammer. There is also a point bonus that decreases as time passes in each level. This mechanic works as an alternate objective for more experienced players, and it also encourages competition between players.  
 
 <img width="161" height="102" alt="image" src="https://github.com/user-attachments/assets/38416fa1-3c90-43fc-86ae-08ec736809d5" />
-`test`
+`test`  
+
 ## Controls
 
 The controls on this game were so simple given the tech at that time. You just had to control a joystick for the direction and a button to JUMP.
