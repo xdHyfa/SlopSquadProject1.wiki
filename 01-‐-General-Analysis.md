@@ -5,7 +5,10 @@ This kind of games revolve around skill rather than the storyline, and they were
 Based on the genre, some similar games could be Hollow knight or Super Mario Bros, though if we focus more on the aesthetic and playability of Donkey Kong, games such as Lode runner, Beauty and the Beast from intellivision and Popeye the game would resemble it more accurately.
 ## History 
 
-Donkey Kong was created by the Japanese enterprise NINTENDO with the intention to penetrate the American market of videogames. It was created by Shigeru Miyamoto, taking as evident inspirations _Popeye_ and _King Kong_. As intended, it was successful, and later on they let the enterprise Coleco create the domestic version on many platforms. The inspiration from _King Kong_ was so evident that they even had to face a lawsuit from Universal Studios for violating their IP.
+Donkey Kong was created by the Japanese enterprise NINTENDO with the intention to penetrate the American market of videogames. It was created by Shigeru Miyamoto, taking as evident inspirations _Popeye_ and _King Kong_. As intended, it was successful, and later on they let the enterprise Coleco create the domestic version on many platforms. The inspiration from _King Kong_ was so evident that they even had to face a lawsuit from Universal Studios for violating their IP.  
+<img width="500" height="388" alt="image" src="https://github.com/user-attachments/assets/43df97a3-4112-42ee-9d70-b55e3611ce73" />
+  
+> Photo of Shigeru Miyamoto.
 
 ### References
 (S/f). Atariage.com.
