@@ -58,6 +58,8 @@ The second level that can appear is the one with the blue platforms. This is act
 On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies that spawn are another type of fire spirits, which can also be destroyed with the hammers that spawn on the map.  
 
 <img width="81" height="123" alt="image" src="https://github.com/user-attachments/assets/26cd1a6e-c67a-4d7f-964c-13a533b6d2e1" />
+  
+> Sprites for the different fire spirits from this stage.  
 
 ### Level 3  
   
