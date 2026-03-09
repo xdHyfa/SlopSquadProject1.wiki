@@ -74,8 +74,13 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
 ### Level 4  
 
   
-### Collision Layout  
-Throughout the different levels, the collision layouts are really similar, as all enemies/obstacles have a low hitbox that the player can jump over with relative ease, with the exception of the springs, which bounce up and down frenetically. The platforms the players stand on tend to be either completely flat or with gradual slopes, which can be walked up and down without getting stuck or needing to jump. Donkey Kong also has a hitbox, acting as another obstacle that can harm the player.   
+### Collision Layout    
+
+Throughout the different levels, the collision layouts are really similar, as all enemies/obstacles have a low hitbox that the player can jump over with relative ease, with the exception of the springs, which bounce up and down frenetically. The platforms the players stand on tend to be either completely flat or with gradual slopes, which can be walked up and down without getting stuck or needing to jump. Donkey Kong also has a hitbox, acting as another obstacle that can harm the player. There are also wall hitboxes on the edges that stop the player from going out of the game bounds.   
+
+The player hitbox by itself is not forgiving, as sometimes, when the obstacle the player is trying to jump over is too high up, the hitboxes might still collide despite the jump. When interacting with platforms, the player only falls down once half point of the player sprite's base is not colliding with the floor. The same can be found when going up slopes, as the sprite goes up after the middle point has crossed the high platform.  
+  
+The ladder hitboxes are fairly simple, as once more, they can only be used when the middle point of the player aligns with the ladder hitbox, which covers the same size as the one of the ladder sprite. 
   
 There are some other special collisions, like the one with the floor with the moving platforms, which triggers a player death when it collides with it, since the player is unable to jump back up to the rest of the level from that point.  The same hitbox is used with the machines at both ends of the rising and lowering platforms.  
   
