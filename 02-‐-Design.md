@@ -72,6 +72,8 @@ On this stage, Donkey Kong doesn't have any barrels to throw, and the enemies th
   
 
 ### Level 4  
+  
+<img width="678" height="780" alt="image" src="https://github.com/user-attachments/assets/e6709ed3-874b-47ab-99ea-e60210d1f552" />
 
   
 ### Collision Layout    
