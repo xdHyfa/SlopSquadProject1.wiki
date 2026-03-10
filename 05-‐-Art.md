@@ -18,7 +18,8 @@ Gameplay: The character was designed specifically to jump over barrels and climb
 ## Sprites  
 
 ### Characters and Objects  
-<img width="252" height="526" alt="image" src="https://github.com/user-attachments/assets/wikiresources/images/art/Captura de pantalla 2026-03-10 105918.png" />
+
+<img width="945" height="217" alt="Captura de pantalla 2026-03-10 105918" src="https://github.com/user-attachments/assets/ee4d2e06-ca29-493e-b2a0-a0aab57a488e" />
   
 # AIXÒ S'HAURIA DE RETALLAR EN MÚLTIPLES SPRITESHEETS INDIVIDUALS PER CADA COSA (OBSTACLES, PLAYER, ETC)   
 
