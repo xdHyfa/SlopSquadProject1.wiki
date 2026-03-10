@@ -1,6 +1,6 @@
 ## Narrative structure
 
-The game is set on a construction site in New York City. Of course, the villain is Donkey Kong. The hero that will be controlled by the player was originally unnamed in the Japanese arcade version but will afterwards be named Jumpman in the US version and then changed to Mario. This hero works as a carpenter and has as his objective to save _Lady_, later named Pauline, a girl kidnapped by the big Donkey Kong. It's the first game using the narrative construction of a lady or a princess that will need her hero to be saved and will be pushed 
+The game is set on a construction site in New York City. Of course, the villain is Donkey Kong. The hero that will be controlled by the player was originally unnamed in the Japanese arcade version but will afterwards be named Jumpman in the US version and then changed to Mario worldwide. This hero works as a carpenter and has as his objective to save _Lady_, later named Pauline, a girl kidnapped by the big Donkey Kong. It's the first game using the narrative construction of a lady or a princess that will need her hero to be saved and will be pushed 
 to the extreme, even nowadays.  
  
 <img width="250" height="323" alt="image" src="https://github.com/user-attachments/assets/6563d05a-01da-4a39-a793-8bceb7fbe462" />  
