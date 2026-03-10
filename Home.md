@@ -13,10 +13,10 @@ Back then, you played as a character mostly known as "Jumpman". The vibe was pur
 > Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   
 https://www.youtube.com/watch?v=rYNMatF5hcU
 ## Students Involved  
-* **Nil Fernández**----Github Account: [xdHyfa](https://github.com/xdHyfa), Responsibilities  
-* **Lux Duart** --------Github Account: [Ballo0x](https://github.com/Ballo0x), Responsibilities  
-* **Daniel Martínez**--Github Account: [Dunge0nraider](https://github.com/Dunge0nraider), Responsibilities  
-* **Marcel Ribot**-----Github Account: [JackP_14](https://github.com/JackP-14), Responsibilities  
+* **Nil Fernández**----Github Account: [xdHyfa](https://github.com/xdHyfa), Sound Designer  
+* **Lux Duart** --------Github Account: [Ballo0x](https://github.com/Ballo0x), Lead Artist  
+* **Daniel Martínez**--Github Account: [Dunge0nraider](https://github.com/Dunge0nraider), Lead Designer
+* **Marcel Ribot**-----Github Account: [JackP_14](https://github.com/JackP-14), Lead Programmer
 
 ## Index of Sections  
 [***01 - General Analysis***](https://github.com/xdHyfa/SlopSquadProject1/wiki/01-%E2%80%90-General-Analysis)  
