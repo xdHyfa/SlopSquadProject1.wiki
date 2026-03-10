@@ -10,7 +10,7 @@ Back then, you played as a character mostly known as "Jumpman". The vibe was pur
 
 
 ![image](https://raw.githubusercontent.com/xdHyfa/SlopSquadProject1/main/wikiresources/images/home/donkeykong.jpg)  
-> Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   
+> Image Sources: https://thegamehoard.com/2020/03/18/donkey-kong-arcade/   https://www.spriters-resource.com/arcade/dk/asset/252263/  
 https://www.youtube.com/watch?v=rYNMatF5hcU
 ## Students Involved  
 * **Nil Fernández**----Github Account: [xdHyfa](https://github.com/xdHyfa), Sound Designer  
