@@ -3,7 +3,7 @@
     
 
 Released by Nintendo back in 1981, Donkey Kong wasn't just another arcade hit, it was the game that introduced us to the world's most famous plumber.
-Back then, you played as a character mostly known as "Jumpman". The vibe was pure old-school tension: you had to sprint across trusses, dodge falling barrels, and scramble up ladders in the middle of a New York City construction site. Your goal? To rescue Pauline,often just called "The Lady" in the original flyers, from the clutches of a giant, stubborn gorilla who wasn't about to give her up without a fight.
+Back then, you played as a character mostly known as "Jumpman". The vibe was pure old-school tension: you had to sprint across trusses, dodge falling barrels, and scramble up ladders in the middle of a New York City construction site. Your goal? To rescue Pauline, often just called "The Lady" in the original flyers, from the clutches of a giant, stubborn gorilla who wasn't about to give her up without a fight.
 
 
 
