@@ -1,5 +1,5 @@
 ![image2](https://i0.wp.com/1.bp.blogspot.com/-1SRuzfSRRpA/XnIXV7wBF6I/AAAAAAAAGXk/rS2kNpOr9SQyyIG49-AqI2qMD6_RQdq-ACLcBGAsYHQ/s1600/Donkey%2BKong.png?resize=800%2C209&ssl=1) 
-## Short Description   
+## Description   
     
 
 Released by Nintendo back in 1981, Donkey Kong wasn't just another arcade hit, it was the game that introduced us to the world's most famous plumber.
