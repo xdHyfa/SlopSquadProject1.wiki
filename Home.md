@@ -25,6 +25,3 @@ https://www.youtube.com/watch?v=rYNMatF5hcU
 [***04 - Audio***](https://github.com/xdHyfa/SlopSquadProject1/wiki/04-%E2%80%90-Audio)  
 [***05 - Art***](https://github.com/xdHyfa/SlopSquadProject1/wiki/05-%E2%80%90-Art)  
   
-
-BORRAR ANTES DE ENVIAR
-  https://app.bibguru.com/p/97958bc6-3e64-4cfa-bc32-83d85626bfb7
