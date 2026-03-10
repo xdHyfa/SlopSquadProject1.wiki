@@ -101,8 +101,8 @@ Point:
 Help text from Pauline:  
 <img width="516" height="49" alt="Captura de pantalla 2026-03-10 110242" src="https://github.com/user-attachments/assets/3f55e9be-ff7a-4883-aff5-11bef7fe25b4" />  
 
-Bonus points:
-<img width="533" height="145" alt="Captura de pantalla 2026-03-10 111017" src="https://github.com/user-attachments/assets/0f2c85c8-50a6-43ce-9e60-22b0b6fa6274" />
+Bonus points:  
+<img width="533" height="145" alt="Captura de pantalla 2026-03-10 111017" src="https://github.com/user-attachments/assets/0f2c85c8-50a6-43ce-9e60-22b0b6fa6274" />  
 
 
 ### Screens
@@ -119,14 +119,14 @@ Players screen:
 Insert name screen:  
 <img width="505" height="286" alt="Captura de pantalla 2026-03-10 110953" src="https://github.com/user-attachments/assets/99452766-7b53-4f58-b90c-0bc0d7c1aebf" />  
 
-How high can you get? screen:
-<img width="249" height="286" alt="Captura de pantalla 2026-03-10 110959" src="https://github.com/user-attachments/assets/f98cf152-2d5d-4846-be5f-cab661b13a1e" />
+How high can you get? screen:  
+<img width="249" height="286" alt="Captura de pantalla 2026-03-10 110959" src="https://github.com/user-attachments/assets/f98cf152-2d5d-4846-be5f-cab661b13a1e" />  
 
 Base stage layout:  
 <img width="492" height="563" alt="Captura de pantalla 2026-03-10 111129" src="https://github.com/user-attachments/assets/5f4dc7b4-6a1b-4cb4-b549-f3e6cd667d99" />  
 
 
-## Level art
+## Level art  
 
 Stage 1 & 2:  
 <img width="996" height="277" alt="Captura de pantalla 2026-03-10 111203" src="https://github.com/user-attachments/assets/4a671aa9-1add-4ad4-91c8-7793f0963091" />  
