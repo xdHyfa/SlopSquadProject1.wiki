@@ -35,8 +35,6 @@ Jumpman golden hammer aninmation:
 
 Pauline:  
 <img width="357" height="166" alt="Captura de pantalla 2026-03-10 110155" src="https://github.com/user-attachments/assets/7db98671-c201-4c2c-aae6-f72cfb0435fc" />  
-
-Pauline grabbed by Donkey Kong:  
 <img width="179" height="90" alt="Captura de pantalla 2026-03-10 110201" src="https://github.com/user-attachments/assets/f659e26b-e728-4eb2-9290-b5c1d09ccf1f" />  
 
 Hammer animation:  
